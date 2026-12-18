@@ -4,12 +4,12 @@ Facility booking for a university: faculties, buildings, rooms, labs, halls and 
 book a slot, faculty admins approve it. There is a web app and an API for the mobile app.
 
 This is the lab app for **Web Application Development with Laravel: Advanced Level** (Universiti Malaya).
-Users have reported fourteen problems with it. Each one has a GitHub issue, a lab page and a set of failing tests
+Users have reported nineteen problems with it. Each one has a GitHub issue, a lab page and a set of failing tests
 (Issue 6 is about measuring, so it has no tests).
 Your job during the week is to fix them.
 
 > `main` starts with the problems only. The answer to an issue is added after it is taught, one commit per issue.
-> Answered so far: Issues 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13 and 14. Issue 6 is measuring only, so it has no code answer.
+> Answered so far: Issues 1, 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18 and 19. Issue 6 is measuring only, so it has no code answer.
 
 ## Setup
 
@@ -89,6 +89,11 @@ curl -s -X POST http://localhost:8000/api/v1/tokens \
 | 12 | 5 | The test suite fails on Fridays and sometimes at random |
 | 13 | Bonus | Two people see the same room as free |
 | 14 | Bonus | When a booking is cancelled, the slot just sits empty |
+| 15 | Extra | Weekly lectures are booked one week at a time |
+| 16 | Extra | A room closes for repairs and nobody is told |
+| 17 | Extra | Booked and never came |
+| 18 | 5 | A weekly lecture takes a form a week |
+| 19 | 5 | Lectures are booked on public holidays |
 
 Each issue except 6 has its tests in `tests/Issues/IssueNNTest.php`. They describe what the app should do, so they are
 red until the issue is fixed. Run one issue's tests with:
